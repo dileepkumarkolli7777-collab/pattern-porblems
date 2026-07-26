@@ -1,0 +1,17 @@
+n = 4
+for i in range (1,n+1):
+    space = ''
+    for j in range(1,i):
+        space = space+' '
+    star = ''
+    for k in range(n-i+1):
+        star = star+'*'
+    print(space+star)
+for i in range (n-1,0,-1):
+    space = ''
+    for j in range(1,i):
+        space = space+' '
+    star = ''
+    for k in range(n-i+1):
+        star = star+'*'
+    print(space+star)
